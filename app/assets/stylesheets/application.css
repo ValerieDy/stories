@@ -1,0 +1,51 @@
+/* Side menu */
+.side-menu {
+  position: fixed;
+  top: 0;
+  left: -250px; /* hidden by default */
+  width: 250px;
+  height: 100%;
+  background-color: #111;
+  color: white;
+  padding: 2rem;
+  transition: left 0.3s ease;
+  z-index: 1000;
+
+  ul {
+    list-style: none;
+    padding: 0;
+
+    li {
+      margin: 1rem 0;
+
+      a {
+        color: white;
+        text-decoration: none;
+        font-size: 1.2rem;
+      }
+    }
+  }
+}
+
+/* Open state */
+.side-menu.open {
+  left: 0;
+}
+
+/* Menu and close icons */
+.menu-icon, .close-icon {
+  width: 20px;   /* small icons */
+  height: 20px;
+  cursor: pointer;
+}
+
+.close-icon {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+/* Optional hover effect */
+.menu-icon:hover, .close-icon:hover {
+  transform: scale(1.2);
+  transition: transform 0.2s ease;
+}

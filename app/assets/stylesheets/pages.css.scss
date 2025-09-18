@@ -1,0 +1,48 @@
+/* Main section */
+.main-section {
+  background: image-url('main-bg.jpg') no-repeat center center;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+
+  .overlay {
+    background-color: rgba(0,0,0,0.5);
+    padding: 2rem;
+    border-radius: 10px;
+  }
+
+  h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  .btn {
+    font-size: 1.2rem;
+    padding: 0.75rem 1.5rem;
+  }
+}
+
+/* Secondary section */
+.secondary-section {
+  background: image-url('secondary-bg.jpg') no-repeat center center;
+  background-size: cover;
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+
+  .overlay {
+    background-color: rgba(0,0,0,0.4);
+    padding: 2rem;
+    border-radius: 10px;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+}

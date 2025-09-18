@@ -1,0 +1,22 @@
+<body>
+  <!-- Header with menu button -->
+  <header>
+    <img id="menu-btn" src="https://content.codecademy.com/projects/z2d/stories/menu-black.svg" alt="Menu" class="menu-icon">
+  </header>
+
+  <!-- Slide-out menu -->
+  <nav id="side-menu" class="side-menu">
+    <img id="close-btn" src="https://content.codecademy.com/projects/z2d/stories/close-black.svg" alt="Close" class="close-icon">
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="#discover">Discover</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <%= yield %>
+
+  <!-- Rails 7 JS importmap -->
+  <%= javascript_importmap_tags %>
+</body>
