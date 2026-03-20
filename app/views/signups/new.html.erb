@@ -1,0 +1,16 @@
+<div class="signup-page">
+  <h1>Join Stories</h1>
+  <%= form_with model: @signup, local: true do |f| %>
+    <div class="field">
+      <%= f.label :firstname, "First Name" %>
+      <%= f.text_field :firstname %>
+    </div>
+    <div class="field">
+      <%= f.label :email, "Email Address" %>
+      <%= f.email_field :email %>
+    </div>
+    <div class="actions">
+      <%= f.submit "Sign Up", class: "btn" %>
+    </div>
+  <% end %>
+</div>
