@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Stories</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+  </head>
+
+  <body>
+    <div class="menu-icon" id="menu-toggle">
+      &#9776; Menu
+    </div>
+
+    <nav class="slide-menu" id="slide-menu">
+      <a href="#" class="close-btn" id="close-btn">&times;</a>
+      <div class="menu-content">
+      <%= link_to "Home", root_path %>
+      <%= link_to "About", pages_about_path %>
+  
+      <a href="#">Stories</a>
+      <a href="#">Contact</a>
+      </div>
+    </nav>
+
+    <%= yield %>
+    
+    <%= javascript_include_tag 'application', 'data-turbolinks-track' => true %>
+  </body>
+</html>

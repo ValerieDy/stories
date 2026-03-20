@@ -1,0 +1,98 @@
+// Global resets for this page layout
+.home-layout {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+  }
+
+  // Buttons
+  .btn {
+    display: inline-block;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+  }
+
+  .primary-btn {
+    background-color: #fff;
+    color: #333;
+    &:hover { background-color: #f0f0f0; }
+  }
+
+  .secondary-btn {
+    background-color: #333;
+    color: #fff;
+    &:hover { background-color: #555; }
+  }
+
+  // Main Section
+  .main-section {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Using a high-quality placeholder image from Unsplash */
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1455390582262-044cdead27d8?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+
+    h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+  }
+
+  // Supporting Section
+  .supporting-section {
+    padding: 80px 0;
+    background-color: #fafafa;
+
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .tagline {
+      font-size: 1.25rem;
+      color: #666;
+    }
+  }
+
+  // Secondary Section
+  .secondary-section {
+    height: 50vh;
+    /* Using a second high-quality placeholder image */
+    background-image: url('https://images.unsplash.com/photo-1473186578172-c141e6798cf4?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; // Adds a nice parallax effect
+  }
+
+  // Discover Section
+  .discover-section {
+    padding: 80px 0;
+    
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+  }
+
+  // Footer
+  .site-footer {
+    padding: 40px 0;
+    background-color: #1a1a1a;
+    color: #aaa;
+    font-size: 0.9rem;
+  }
+}
